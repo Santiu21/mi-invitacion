@@ -1,0 +1,244 @@
+/* Importar fuente Roboto de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #c7d5e0; /* Color de texto claro de Steam */
+    background-color: #1b2838; /* Color de fondo oscuro de Steam */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alinea el contenido arriba */
+    padding: 20px;
+}
+
+.steam-background {
+    background-image: url('https://i.ibb.co/S7q4d5V/circuit-background.png'); /* Fondo de circuitos */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    max-width: 1200px; /* Ancho máximo para el contenido */
+    border-radius: 8px;
+    overflow: hidden; /* Para que el header y main queden dentro */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.steam-header {
+    background-color: #171a21; /* Color de la barra superior de Steam */
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #000;
+}
+
+.steam-logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.steam-logo img {
+    height: 30px;
+    margin-right: 10px;
+}
+
+.steam-nav a {
+    color: #c7d5e0;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+.steam-nav a:hover {
+    color: #66c0f4; /* Color azul de Steam al pasar el ratón */
+}
+
+.steam-content {
+    padding: 20px 30px;
+    background-color: rgba(27, 40, 56, 0.9); /* Fondo principal de la página con transparencia */
+}
+
+.game-page-container {
+    background-color: #1a232f; /* Fondo del "recuadro" principal de la página de juego */
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.game-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #66c0f4; /* Azul característico de Steam */
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.game-details {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap; /* Permite que los elementos se envuelvan en pantallas pequeñas */
+}
+
+.game-image-section {
+    flex: 1 1 300px; /* Crece y encoge, con un tamaño base de 300px */
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #0d121c; /* Fondo oscuro para la sección de la imagen */
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.game-cover-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border: 1px solid #36455a;
+}
+
+.buy-section {
+    width: 100%;
+    text-align: center;
+}
+
+.add-to-cart-btn, .add-to-wishlist-btn {
+    background-color: #5d83ae; /* Azul de botón de Steam */
+    color: #ffffff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 3px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    width: 80%; /* Ocupa un buen ancho */
+    max-width: 250px;
+    transition: background-color 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #66c0f4;
+}
+
+.add-to-wishlist-btn {
+    background-color: #3f5d7d;
+}
+
+.add-to-wishlist-btn:hover {
+    background-color: #4a759e;
+}
+
+.price {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    color: #a4d257; /* Verde para "GRATIS" */
+    margin-bottom: 15px;
+}
+
+.game-info-section {
+    flex: 2 1 500px; /* Crece y encoge, con un tamaño base de 500px */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-box {
+    background-color: #0d121c; /* Fondo oscuro para los recuadros de información */
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid #36455a;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.info-box h2 {
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #36455a;
+    padding-bottom: 10px;
+}
+
+.info-box p, .info-box ul {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.info-box ul {
+    list-style: none; /* Eliminar viñetas predeterminadas */
+    padding-left: 0;
+}
+
+.info-box ul li {
+    margin-bottom: 5px;
+}
+
+.info-box ul li strong {
+    color: #66c0f4;
+    margin-right: 5px;
+}
+
+.warning {
+    color: #d1b147; /* Amarillo para advertencias */
+    font-weight: 700;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.party-info-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Una columna por defecto */
+    gap: 15px;
+}
+
+@media (min-width: 768px) {
+    .party-info-grid {
+        grid-template-columns: 1fr 1fr; /* Dos columnas en pantallas más grandes */
+    }
+}
+
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+    .game-details {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .game-image-section, .game-info-section {
+        flex: 1 1 100%; /* Ocupan todo el ancho */
+    }
+    .steam-header {
+        flex-direction: column;
+        padding: 15px;
+    }
+    .steam-logo {
+        margin-bottom: 10px;
+    }
+    .game-title {
+        font-size: 24px;
+    }
+    .add-to-cart-btn, .add-to-wishlist-btn {
+        width: 100%;
+        max-width: none;
+    }
+}
